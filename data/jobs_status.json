@@ -19,7 +19,7 @@
 },
 "alpari.com": {
 "state": "fetched",
-"jobs": 33,
+"jobs": 30,
 "source": "smartrecruiters",
 "reason": ""
 },
@@ -85,7 +85,7 @@
 },
 "avatrade.com": {
 "state": "fetched",
-"jobs": 15,
+"jobs": 16,
 "source": "comeet",
 "reason": ""
 },
@@ -103,7 +103,7 @@
 },
 "binance.com": {
 "state": "fetched",
-"jobs": 223,
+"jobs": 230,
 "source": "greenhouse",
 "reason": ""
 },
@@ -133,7 +133,7 @@
 },
 "bitfinex.com": {
 "state": "fetched",
-"jobs": 23,
+"jobs": 32,
 "source": "recruitee",
 "reason": ""
 },
@@ -145,7 +145,7 @@
 },
 "bitget.com": {
 "state": "fetched",
-"jobs": 273,
+"jobs": 271,
 "source": "moka",
 "reason": ""
 },
@@ -187,7 +187,7 @@
 },
 "bitpanda.com": {
 "state": "fetched",
-"jobs": 36,
+"jobs": 38,
 "source": "greenhouse",
 "reason": ""
 },
@@ -211,7 +211,7 @@
 },
 "bitvavo.com": {
 "state": "fetched",
-"jobs": 13,
+"jobs": 14,
 "source": "ashby",
 "reason": ""
 },
@@ -277,7 +277,7 @@
 },
 "btse.com": {
 "state": "fetched",
-"jobs": 37,
+"jobs": 36,
 "source": "lever",
 "reason": ""
 },
@@ -301,7 +301,7 @@
 },
 "bybit.com": {
 "state": "fetched",
-"jobs": 165,
+"jobs": 164,
 "source": "greenhouse",
 "reason": ""
 },
@@ -319,7 +319,7 @@
 },
 "capital.com": {
 "state": "fetched",
-"jobs": 36,
+"jobs": 32,
 "source": "lever",
 "reason": ""
 },
@@ -361,7 +361,7 @@
 },
 "coinbase.com": {
 "state": "fetched",
-"jobs": 257,
+"jobs": 253,
 "source": "greenhouse",
 "reason": ""
 },
@@ -409,7 +409,7 @@
 },
 "coins.ph": {
 "state": "fetched",
-"jobs": 91,
+"jobs": 90,
 "source": "lever",
 "reason": ""
 },
@@ -439,7 +439,7 @@
 },
 "crypto.com": {
 "state": "fetched",
-"jobs": 94,
+"jobs": 98,
 "source": "lever",
 "reason": ""
 },
@@ -481,7 +481,7 @@
 },
 "deribit.com": {
 "state": "fetched",
-"jobs": 257,
+"jobs": 253,
 "source": "greenhouse",
 "reason": ""
 },
@@ -583,7 +583,7 @@
 },
 "etoro.com": {
 "state": "fetched",
-"jobs": 18,
+"jobs": 16,
 "source": "greenhouse",
 "reason": ""
 },
@@ -601,7 +601,7 @@
 },
 "exness.com": {
 "state": "fetched",
-"jobs": 39,
+"jobs": 40,
 "source": "greenhouse",
 "reason": ""
 },
@@ -649,7 +649,7 @@
 },
 "fpmarkets.com": {
 "state": "fetched",
-"jobs": 82,
+"jobs": 80,
 "source": "workable",
 "reason": ""
 },
@@ -709,7 +709,7 @@
 },
 "fxpro.com": {
 "state": "fetched",
-"jobs": 50,
+"jobs": 48,
 "source": "greenhouse",
 "reason": ""
 },
@@ -721,7 +721,7 @@
 },
 "fxtm.com": {
 "state": "fetched",
-"jobs": 33,
+"jobs": 30,
 "source": "smartrecruiters",
 "reason": ""
 },
@@ -762,10 +762,10 @@
 "reason": "LinkedIn blocks automated reading; not fetched"
 },
 "gemini.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 22,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "click-sec.com": {
 "state": "not fetched",
@@ -888,10 +888,10 @@
 "reason": "board is live with 0 open roles"
 },
 "ig.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 20,
 "source": "workday",
-"reason": "board did not answer"
+"reason": ""
 },
 "independentreserve.com": {
 "state": "fetched",
@@ -966,10 +966,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "justmarkets.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 137,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "kcmtrade.com": {
 "state": "not fetched",
@@ -985,7 +985,7 @@
 },
 "kraken.com": {
 "state": "fetched",
-"jobs": 95,
+"jobs": 92,
 "source": "ashby",
 "reason": ""
 },
@@ -1032,10 +1032,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "luno.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 6,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "m2.com": {
 "state": "not fetched",
@@ -1189,7 +1189,7 @@
 },
 "oanda.com": {
 "state": "fetched",
-"jobs": 27,
+"jobs": 33,
 "source": "workday",
 "reason": ""
 },
@@ -1201,13 +1201,13 @@
 },
 "okx.com": {
 "state": "fetched",
-"jobs": 386,
+"jobs": 390,
 "source": "greenhouse",
 "reason": ""
 },
 "oneroyal.com": {
 "state": "fetched",
-"jobs": 16,
+"jobs": 17,
 "source": "bamboohr",
 "reason": ""
 },
@@ -1285,7 +1285,7 @@
 },
 "pepperstone.com": {
 "state": "fetched",
-"jobs": 20,
+"jobs": 17,
 "source": "workable",
 "reason": ""
 },
@@ -1423,7 +1423,7 @@
 },
 "swissquote.com": {
 "state": "fetched",
-"jobs": 33,
+"jobs": 36,
 "source": "smartrecruiters",
 "reason": ""
 },
@@ -1465,7 +1465,7 @@
 },
 "tickmill.com": {
 "state": "fetched",
-"jobs": 48,
+"jobs": 49,
 "source": "bamboohr",
 "reason": ""
 },
@@ -1621,13 +1621,13 @@
 },
 "weltrade.com": {
 "state": "fetched",
-"jobs": 5,
+"jobs": 6,
 "source": "peopleforce",
 "reason": ""
 },
 "whitebit.com": {
 "state": "fetched",
-"jobs": 52,
+"jobs": 51,
 "source": "greenhouse",
 "reason": ""
 },
@@ -1651,7 +1651,7 @@
 },
 "xs.com": {
 "state": "fetched",
-"jobs": 14,
+"jobs": 15,
 "source": "bamboohr",
 "reason": ""
 },
@@ -1663,7 +1663,7 @@
 },
 "xtb.com": {
 "state": "fetched",
-"jobs": 40,
+"jobs": 41,
 "source": "lever",
 "reason": ""
 },
