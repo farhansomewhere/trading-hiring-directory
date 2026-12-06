@@ -145,7 +145,7 @@
 },
 "bitget.com": {
 "state": "fetched",
-"jobs": 272,
+"jobs": 273,
 "source": "moka",
 "reason": ""
 },
@@ -601,7 +601,7 @@
 },
 "exness.com": {
 "state": "fetched",
-"jobs": 41,
+"jobs": 40,
 "source": "greenhouse",
 "reason": ""
 },
@@ -708,10 +708,10 @@
 "reason": ""
 },
 "fxpro.com": {
-"state": "fetched",
-"jobs": 45,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "fxtrade.co.jp": {
 "state": "not fetched",
@@ -762,10 +762,10 @@
 "reason": "LinkedIn blocks automated reading; not fetched"
 },
 "gemini.com": {
-"state": "fetched",
-"jobs": 9,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "click-sec.com": {
 "state": "not fetched",
@@ -888,10 +888,10 @@
 "reason": "board is live with 0 open roles"
 },
 "ig.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 80,
 "source": "workday",
-"reason": "board did not answer"
+"reason": ""
 },
 "independentreserve.com": {
 "state": "fetched",
@@ -966,10 +966,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "justmarkets.com": {
-"state": "fetched",
-"jobs": 131,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "kcmtrade.com": {
 "state": "not fetched",
@@ -1032,10 +1032,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "luno.com": {
-"state": "fetched",
-"jobs": 9,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "m2.com": {
 "state": "not fetched",
@@ -1140,10 +1140,10 @@
 "reason": "no job listings found on the page"
 },
 "myfundedfutures.com": {
-"state": "fetched",
-"jobs": 6,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "naga.com": {
 "state": "fetched",
@@ -1242,10 +1242,10 @@
 "reason": "board is live with 0 open roles"
 },
 "ostium.com": {
-"state": "fetched",
+"state": "not fetched",
 "jobs": 0,
 "source": "ashby",
-"reason": "board is live with 0 open roles"
+"reason": "board did not answer"
 },
 "ovex.com": {
 "state": "not fetched",
