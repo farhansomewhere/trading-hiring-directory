@@ -103,7 +103,7 @@
 },
 "binance.com": {
 "state": "fetched",
-"jobs": 231,
+"jobs": 228,
 "source": "greenhouse",
 "reason": ""
 },
@@ -301,7 +301,7 @@
 },
 "bybit.com": {
 "state": "fetched",
-"jobs": 162,
+"jobs": 164,
 "source": "greenhouse",
 "reason": ""
 },
@@ -708,10 +708,10 @@
 "reason": ""
 },
 "fxpro.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 50,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "fxtrade.co.jp": {
 "state": "not fetched",
@@ -762,10 +762,10 @@
 "reason": "LinkedIn blocks automated reading; not fetched"
 },
 "gemini.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 5,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "click-sec.com": {
 "state": "not fetched",
@@ -888,10 +888,10 @@
 "reason": "board is live with 0 open roles"
 },
 "ig.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 20,
 "source": "workday",
-"reason": "board did not answer"
+"reason": ""
 },
 "independentreserve.com": {
 "state": "fetched",
@@ -1140,10 +1140,10 @@
 "reason": "no job listings found on the page"
 },
 "myfundedfutures.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 7,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "naga.com": {
 "state": "fetched",
@@ -1453,7 +1453,7 @@
 },
 "the5ers.com": {
 "state": "fetched",
-"jobs": 2,
+"jobs": 3,
 "source": "comeet",
 "reason": ""
 },
