@@ -91,7 +91,7 @@
 },
 "axi.com": {
 "state": "fetched",
-"jobs": 31,
+"jobs": 32,
 "source": "greenhouse",
 "reason": ""
 },
@@ -103,7 +103,7 @@
 },
 "binance.com": {
 "state": "fetched",
-"jobs": 236,
+"jobs": 232,
 "source": "greenhouse",
 "reason": ""
 },
@@ -133,7 +133,7 @@
 },
 "bitfinex.com": {
 "state": "fetched",
-"jobs": 32,
+"jobs": 9,
 "source": "recruitee",
 "reason": ""
 },
@@ -145,7 +145,7 @@
 },
 "bitget.com": {
 "state": "fetched",
-"jobs": 262,
+"jobs": 259,
 "source": "moka",
 "reason": ""
 },
@@ -301,7 +301,7 @@
 },
 "bybit.com": {
 "state": "fetched",
-"jobs": 170,
+"jobs": 168,
 "source": "greenhouse",
 "reason": ""
 },
@@ -319,7 +319,7 @@
 },
 "capital.com": {
 "state": "fetched",
-"jobs": 35,
+"jobs": 38,
 "source": "lever",
 "reason": ""
 },
@@ -348,10 +348,10 @@
 "reason": "LinkedIn blocks automated reading; not fetched"
 },
 "cmcmarkets.com": {
-"state": "fetched",
-"jobs": 20,
+"state": "not fetched",
+"jobs": 0,
 "source": "workday",
-"reason": ""
+"reason": "board did not answer"
 },
 "cmtrading.com": {
 "state": "not fetched",
@@ -361,7 +361,7 @@
 },
 "coinbase.com": {
 "state": "fetched",
-"jobs": 225,
+"jobs": 223,
 "source": "greenhouse",
 "reason": ""
 },
@@ -439,7 +439,7 @@
 },
 "crypto.com": {
 "state": "fetched",
-"jobs": 103,
+"jobs": 102,
 "source": "lever",
 "reason": ""
 },
@@ -480,10 +480,10 @@
 "reason": "page lists 5 job links but publishes no machine-readable job data"
 },
 "deribit.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 223,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "deriv.com": {
 "state": "not fetched",
@@ -565,7 +565,7 @@
 },
 "eightcap.com": {
 "state": "fetched",
-"jobs": 9,
+"jobs": 8,
 "source": "workable",
 "reason": ""
 },
@@ -601,7 +601,7 @@
 },
 "exness.com": {
 "state": "fetched",
-"jobs": 40,
+"jobs": 39,
 "source": "greenhouse",
 "reason": ""
 },
@@ -709,7 +709,7 @@
 },
 "fxpro.com": {
 "state": "fetched",
-"jobs": 48,
+"jobs": 49,
 "source": "greenhouse",
 "reason": ""
 },
@@ -966,10 +966,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "justmarkets.com": {
-"state": "fetched",
-"jobs": 133,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "kcmtrade.com": {
 "state": "not fetched",
@@ -991,7 +991,7 @@
 },
 "kucoin.com": {
 "state": "fetched",
-"jobs": 33,
+"jobs": 19,
 "source": "moka",
 "reason": ""
 },
@@ -1032,10 +1032,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "luno.com": {
-"state": "fetched",
-"jobs": 8,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "m2.com": {
 "state": "not fetched",
@@ -1140,10 +1140,10 @@
 "reason": "no job listings found on the page"
 },
 "myfundedfutures.com": {
-"state": "fetched",
-"jobs": 7,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "naga.com": {
 "state": "fetched",
@@ -1200,10 +1200,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "okx.com": {
-"state": "fetched",
-"jobs": 408,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "oneroyal.com": {
 "state": "fetched",
@@ -1285,7 +1285,7 @@
 },
 "pepperstone.com": {
 "state": "fetched",
-"jobs": 26,
+"jobs": 27,
 "source": "workable",
 "reason": ""
 },
@@ -1308,10 +1308,10 @@
 "reason": ""
 },
 "primexbt.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 23,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "purple-trading.com": {
 "state": "fetched",
@@ -1465,7 +1465,7 @@
 },
 "tickmill.com": {
 "state": "fetched",
-"jobs": 52,
+"jobs": 55,
 "source": "bamboohr",
 "reason": ""
 },
@@ -1483,7 +1483,7 @@
 },
 "tmgm.com": {
 "state": "fetched",
-"jobs": 60,
+"jobs": 59,
 "source": "workable",
 "reason": ""
 },
@@ -1627,7 +1627,7 @@
 },
 "whitebit.com": {
 "state": "fetched",
-"jobs": 51,
+"jobs": 49,
 "source": "greenhouse",
 "reason": ""
 },
@@ -1645,7 +1645,7 @@
 },
 "xm.com": {
 "state": "fetched",
-"jobs": 77,
+"jobs": 79,
 "source": "lever",
 "reason": ""
 },
@@ -1663,7 +1663,7 @@
 },
 "xtb.com": {
 "state": "fetched",
-"jobs": 34,
+"jobs": 33,
 "source": "lever",
 "reason": ""
 },
