@@ -103,7 +103,7 @@
 },
 "binance.com": {
 "state": "fetched",
-"jobs": 232,
+"jobs": 231,
 "source": "greenhouse",
 "reason": ""
 },
@@ -301,7 +301,7 @@
 },
 "bybit.com": {
 "state": "fetched",
-"jobs": 168,
+"jobs": 171,
 "source": "greenhouse",
 "reason": ""
 },
@@ -439,7 +439,7 @@
 },
 "crypto.com": {
 "state": "fetched",
-"jobs": 102,
+"jobs": 105,
 "source": "lever",
 "reason": ""
 },
@@ -480,10 +480,10 @@
 "reason": "page lists 5 job links but publishes no machine-readable job data"
 },
 "deribit.com": {
-"state": "fetched",
-"jobs": 221,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "deriv.com": {
 "state": "not fetched",
@@ -582,10 +582,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "etoro.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 16,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "evest.com": {
 "state": "not fetched",
@@ -600,10 +600,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "exness.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 37,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "finecobank.com": {
 "state": "not fetched",
@@ -1032,10 +1032,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "luno.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 8,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "m2.com": {
 "state": "not fetched",
@@ -1140,10 +1140,10 @@
 "reason": "no job listings found on the page"
 },
 "myfundedfutures.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 7,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "naga.com": {
 "state": "fetched",
@@ -1200,10 +1200,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "okx.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 412,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "oneroyal.com": {
 "state": "fetched",
@@ -1453,7 +1453,7 @@
 },
 "the5ers.com": {
 "state": "fetched",
-"jobs": 4,
+"jobs": 3,
 "source": "comeet",
 "reason": ""
 },
@@ -1506,10 +1506,10 @@
 "reason": ""
 },
 "topstep.com": {
-"state": "fetched",
-"jobs": 21,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "tradenation.com": {
 "state": "fetched",
@@ -1626,10 +1626,10 @@
 "reason": "board is live with 0 open roles"
 },
 "whitebit.com": {
-"state": "fetched",
-"jobs": 52,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "windsorbrokers.com": {
 "state": "fetched",
@@ -1638,10 +1638,10 @@
 "reason": ""
 },
 "woox.io": {
-"state": "fetched",
-"jobs": 2,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "xm.com": {
 "state": "fetched",
