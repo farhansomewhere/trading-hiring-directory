@@ -126,10 +126,10 @@
 "reason": "board is live with 0 open roles"
 },
 "bitbank.cc": {
-"state": "not fetched",
-"jobs": 0,
-"source": "web page",
-"reason": "no job listings found on the page"
+"state": "fetched",
+"jobs": 25,
+"source": "hrmos",
+"reason": ""
 },
 "bitfinex.com": {
 "state": "fetched",
@@ -301,7 +301,7 @@
 },
 "bybit.com": {
 "state": "fetched",
-"jobs": 172,
+"jobs": 171,
 "source": "greenhouse",
 "reason": ""
 },
@@ -480,10 +480,10 @@
 "reason": "page lists 5 job links but publishes no machine-readable job data"
 },
 "deribit.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 214,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "deriv.com": {
 "state": "not fetched",
@@ -582,10 +582,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "etoro.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 16,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "evest.com": {
 "state": "not fetched",
@@ -600,10 +600,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "exness.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 36,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "finecobank.com": {
 "state": "not fetched",
@@ -966,10 +966,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "justmarkets.com": {
-"state": "fetched",
-"jobs": 129,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "kcmtrade.com": {
 "state": "not fetched",
@@ -1032,10 +1032,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "luno.com": {
-"state": "fetched",
-"jobs": 8,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "m2.com": {
 "state": "not fetched",
@@ -1140,10 +1140,10 @@
 "reason": "no job listings found on the page"
 },
 "myfundedfutures.com": {
-"state": "fetched",
-"jobs": 7,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "naga.com": {
 "state": "fetched",
@@ -1200,10 +1200,10 @@
 "reason": "page did not finish loading in a browser, and a plain fetch found no machine-readable job data"
 },
 "okx.com": {
-"state": "fetched",
-"jobs": 423,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "oneroyal.com": {
 "state": "fetched",
@@ -1230,10 +1230,10 @@
 "reason": "LinkedIn blocks automated reading; not fetched"
 },
 "orderly.network": {
-"state": "fetched",
-"jobs": 14,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "osl.com": {
 "state": "fetched",
@@ -1308,10 +1308,10 @@
 "reason": ""
 },
 "primexbt.com": {
-"state": "fetched",
-"jobs": 22,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "purple-trading.com": {
 "state": "fetched",
@@ -1506,10 +1506,10 @@
 "reason": ""
 },
 "topstep.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 20,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "tradenation.com": {
 "state": "fetched",
@@ -1626,10 +1626,10 @@
 "reason": ""
 },
 "whitebit.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 56,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "windsorbrokers.com": {
 "state": "fetched",
@@ -1638,10 +1638,10 @@
 "reason": ""
 },
 "woox.io": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 2,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "xm.com": {
 "state": "fetched",
