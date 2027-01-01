@@ -103,7 +103,7 @@
 },
 "binance.com": {
 "state": "fetched",
-"jobs": 243,
+"jobs": 240,
 "source": "greenhouse",
 "reason": ""
 },
@@ -301,7 +301,7 @@
 },
 "bybit.com": {
 "state": "fetched",
-"jobs": 168,
+"jobs": 170,
 "source": "greenhouse",
 "reason": ""
 },
@@ -708,10 +708,10 @@
 "reason": ""
 },
 "fxpro.com": {
-"state": "fetched",
-"jobs": 53,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "fxtrade.co.jp": {
 "state": "not fetched",
@@ -967,7 +967,7 @@
 },
 "justmarkets.com": {
 "state": "fetched",
-"jobs": 133,
+"jobs": 132,
 "source": "greenhouse",
 "reason": ""
 },
@@ -1201,7 +1201,7 @@
 },
 "okx.com": {
 "state": "fetched",
-"jobs": 420,
+"jobs": 421,
 "source": "greenhouse",
 "reason": ""
 },
@@ -1308,10 +1308,10 @@
 "reason": ""
 },
 "primexbt.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 20,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "purple-trading.com": {
 "state": "fetched",
