@@ -103,7 +103,7 @@
 },
 "binance.com": {
 "state": "fetched",
-"jobs": 240,
+"jobs": 241,
 "source": "greenhouse",
 "reason": ""
 },
@@ -361,7 +361,7 @@
 },
 "coinbase.com": {
 "state": "fetched",
-"jobs": 211,
+"jobs": 210,
 "source": "greenhouse",
 "reason": ""
 },
@@ -708,10 +708,10 @@
 "reason": ""
 },
 "fxpro.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 53,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "fxtrade.co.jp": {
 "state": "not fetched",
@@ -888,10 +888,10 @@
 "reason": "board is live with 0 open roles"
 },
 "ig.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 20,
 "source": "workday",
-"reason": "board did not answer"
+"reason": ""
 },
 "independentreserve.com": {
 "state": "fetched",
@@ -1308,10 +1308,10 @@
 "reason": ""
 },
 "primexbt.com": {
-"state": "fetched",
-"jobs": 20,
+"state": "not fetched",
+"jobs": 0,
 "source": "greenhouse",
-"reason": ""
+"reason": "board did not answer"
 },
 "purple-trading.com": {
 "state": "fetched",
@@ -1380,10 +1380,10 @@
 "reason": "LinkedIn blocks automated reading; not fetched"
 },
 "home.saxo": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 20,
 "source": "workday",
-"reason": "board did not answer"
+"reason": ""
 },
 "sbivc.co.jp": {
 "state": "not fetched",
@@ -1506,10 +1506,10 @@
 "reason": ""
 },
 "topstep.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 20,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "tradenation.com": {
 "state": "fetched",
@@ -1626,10 +1626,10 @@
 "reason": ""
 },
 "whitebit.com": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 62,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "windsorbrokers.com": {
 "state": "fetched",
@@ -1638,10 +1638,10 @@
 "reason": ""
 },
 "woox.io": {
-"state": "not fetched",
-"jobs": 0,
+"state": "fetched",
+"jobs": 2,
 "source": "greenhouse",
-"reason": "board did not answer"
+"reason": ""
 },
 "xm.com": {
 "state": "fetched",
